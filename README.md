@@ -1,4 +1,4 @@
-Projet dans le cadre du cours OUTILS NUMÉRIQUES.
+Projet co-réalisé avec ma collègue de Classe Céline Cramilly dans le cadre du cours OUTILS NUMÉRIQUES.
 Encadré par Monsieur SIDDI Romain.
 -----------------------------------------------------------------------------
 Description: 
